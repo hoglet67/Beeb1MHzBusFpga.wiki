@@ -2,3 +2,4 @@
 * BeebSCSI
 * Midi Interfaces
 * Ram Disk
+* BBC Teletext Adapter

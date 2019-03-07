@@ -2,3 +2,5 @@ There were a selection of different MIDI interfaces that connected to the 1MHz b
 * Hybrid Music 2000
 * EMR BBC MIDI Interface
 * Powertran BBC Midi Interface
+* UMI 2B
+* UMI 4B

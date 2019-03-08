@@ -6,3 +6,5 @@ The Beeb1MHzBusFpga is a open FPGA add-on PCB that allows a Xilinx FPGA Spartan 
 
 Please follow the development at:
 [Stardot Thread](https://stardot.org.uk/forums/viewtopic.php?f=3&t=16643)
+
+We have a [List](https://github.com/hoglet67/Beeb1MHzBusFpga/wiki/Legacy-1Mhz-Devices) of Legacy devices that can be attached using the 1MHz bus.

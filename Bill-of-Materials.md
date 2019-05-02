@@ -6,7 +6,7 @@
 | 330R resistor | [Farnell 2401740](https://uk.farnell.com/multicomp/mcmf006ff3300a50/res-330r-1-600mw-axial-metal-film/dp/2401740) | 2 | R5-6 | min order 10 |
 | 1K0 resistor | [Farnell 2401753](https://uk.farnell.com/multicomp/mcmf006ff1001a50/res-1k-1-600mw-axial-metal-film/dp/2401753) | 6 | R1-4,10-11 | min order 10 |
 | 10K resistor | [Farnell 2401780](https://uk.farnell.com/multicomp/mcmf006ff1002a50/res-10k-1-600mw-axial-metal-film/dp/2401780) | 1 | R7 | min order 10  |
-| 2K2 8-way resistor network (9 pin) | [Farnell 9356916](https://uk.farnell.com/bourns/4609x-101-222lf/resistor-network-2k2/dp/9356916) [Spiratronics](http://spiratronics.com/8-commoned-resistor-network-2k2.html) | 6 | RN1-6  | |
+| 2K2 8-way resistor network | [Farnell 9356916](https://uk.farnell.com/bourns/4609x-101-222lf/resistor-network-2k2/dp/9356916) [Spiratronics](http://spiratronics.com/8-commoned-resistor-network-2k2.html) | 6 | RN1-6  | 9 pin SIL package |
 
 ## Capacitors
 

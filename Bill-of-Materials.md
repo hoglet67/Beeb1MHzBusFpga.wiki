@@ -22,7 +22,7 @@
 |-------------------|----------|----------|----------|-------|
 | 2N3904 NPN transistor | [Farnell 1574370](https://uk.farnell.com/multicomp/2n3904/transistor-npn-to-92/dp/1574370) | 2 | Q1-2 | |
 | SN74LVC245AN | [Farnell 1749756](https://uk.farnell.com/texas-instruments/sn74lvc245an/logic-bus-transcvr-octal-20dip/dp/1749756) | 3 | U1-3 | |
-| IS61WV5128BLL-10TLI 512Kx8 10ns SRAM | [Farnell 2901200](https://uk.farnell.com/integrated-silicon-solution-issi/is61wv5128bll-10tli/sram-4mbit-10ns-tsop-ii-44/dp/2901200) | 1 | U4 | | 
+| IS61WV5128BLL-10TLI<br/>512Kx8 10ns SRAM | [Farnell 2901200](https://uk.farnell.com/integrated-silicon-solution-issi/is61wv5128bll-10tli/sram-4mbit-10ns-tsop-ii-44/dp/2901200) | 1 | U4 | | 
 | MCP4822-E/P SPI DAC | [Farnell 1439413](https://uk.farnell.com/microchip/mcp4822-e-p/12bit-dac-spi-vref-dual-pdip8/dp/1439413) | 1 | U5 | |
 | 0.3mm green LED | | 1 | D1 | |
 | 0.3mm red LED | | 1 | D2 | |

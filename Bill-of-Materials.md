@@ -1,4 +1,4 @@
-## Passive Components
+## Resistors
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
@@ -7,6 +7,11 @@
 | 1K0 0.3W metal film resistor |  | 6 | R1-4,10-11 | |
 | 10K 0.3W metal film resistor |  | 1 | R7 | |
 | 2K2 8-way resistor network (9 pin) | | 6 | RN1-6  | |
+
+## Capacitors
+
+|  Part Description | Supplier | Quantity | Part Ref | Notes |
+|-------------------|----------|----------|----------|-------|
 | 0.1uF polyester film axial capacitor | | 6 | C1-6  | |
 | 1.0uF polyester film capacitor (5mm lead pitch) | | 2 | C7-8 | |
 | 10uF 50V radial electrolytic capacitor | | 1 | C9 | |
@@ -19,18 +24,24 @@
 | SN74LVC245AN | [Farnell 1749756](https://uk.farnell.com/texas-instruments/sn74lvc245an/logic-bus-transcvr-octal-20dip/dp/1749756) | 3 | U1-3 | |
 | IS61WV5128BLL-10TLI 512Kx8 10ns SRAM | [Farnell 2901200](https://uk.farnell.com/integrated-silicon-solution-issi/is61wv5128bll-10tli/sram-4mbit-10ns-tsop-ii-44/dp/2901200) | 1 | U4 | | 
 | MCP4822-E/P SPI DAC | [Farnell 1439413](https://uk.farnell.com/microchip/mcp4822-e-p/12bit-dac-spi-vref-dual-pdip8/dp/1439413) | 1 | U5 | |
+| 0.3mm green LED | 1 | D1 | |
+| 0.3mm red LED | 1 | D2 | |
 
 
 # Sockets / Connectors
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| 34 way male IDC connector | | 1 | J1 | either straight or right angled can be used |
-| Lumberg 1553-02 RCA Socket | [Farnell 2472275](https://uk.farnell.com/lumberg/1553-02-black/rca-chassis-socket-90deg-2pos/dp/2472275) [RS 909-2235](https://uk.rs-online.com/web/p/rca-connectors/9092235) | 2 | | very specific footprint |
-Right Angled Phono PCB Mounting Socket | [RS 909-2235](https://uk.rs-online.com/web/p/rca-connectors/9092235)
-| 64 way 0.1" SIL socket strip | | 1 | for RN1-RN6 |
 | 8 pin IC socket | | 1 | |
 | 20 pin IC socket | | 3 | |
+| 64 way 0.1" SIL socket strip | | 1 | for RN1-RN6 |
+| 34 way male IDC connector | | 1 | J1 | either straight or right angled can be used |
+| 2x20 way straight female 0.1" socket | | 2 | J2-3 | |
+| 2x6 way straight female 0.1" socket | | 3 | J10 | | 
+| 2x6 way right-angle female 0.1" socket | | 3 | J4-5,12 | | 
+| 1x2 way straight male 0.1" header | | 2 | J8-9 | |
+| 2x2 way straight male 0.1" header | | 1 | J11 | |
+| Lumberg 1553-02 RCA Socket | [Farnell 2472275](https://uk.farnell.com/lumberg/1553-02-black/rca-chassis-socket-90deg-2pos/dp/2472275) [RS 909-2235](https://uk.rs-online.com/web/p/rca-connectors/9092235) | 2 | J6-7 | very specific footprint |
 
 ## Miscellaneous
 
@@ -42,4 +53,15 @@ Right Angled Phono PCB Mounting Socket | [RS 909-2235](https://uk.rs-online.com/
 
 ## FPGA Module
 
+[Xilinx FPGA SPartan 6 XS6SLX9 Core Board](https://www.ebay.com/itm/Xilinx-XC6SLX9-Spartan-6-FPGA-Core-Board-Nano-Size-/111640406811) (eBay seller eepizza, price ~£25)
+
+The 6-pin programming header needs some modification to be accessible when the module is fitted. Options include:
+- desolder the header and fit on the reverse side
+- desolder the header and replace with a right angle version
+- carefully bend the existing header so the pins are at a right angle
+- message the seller when ordering and ask that the board be supplied with just this header unfitted
+
 ## Xilinx Programming Cable
+
+* [Xilinx USB Platform Cable Clone](https://www.ebay.co.uk/itm/Xilinx-Platform-USB-Download-Cable-Jtag-Programmer-for-FPGA-CPLD-C-Mod-XC2C64A/281641090853) (eBay seller t-mall2013, price ~£20)
+* 

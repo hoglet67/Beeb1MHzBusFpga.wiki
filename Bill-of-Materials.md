@@ -12,9 +12,9 @@
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| 0.1uF multi later ceramic capacitor | [Farnell 2860037](https://uk.farnell.com/vishay/a104m15x7rf5taa/cap-0-1-f-50v-20-x7r/dp/2860037) | 6 | C1-6  | axial leaded |
-| 1.0uF polyester film capacitor (5mm lead pitch) | | 2 | C7-8 | |
-| 10uF 50V radial electrolytic capacitor | | 1 | C9 | |
+| 0.1uF multi layer axial ceramic| [Farnell 2860037](https://uk.farnell.com/vishay/a104m15x7rf5taa/cap-0-1-f-50v-20-x7r/dp/2860037) | 6 | C1-6  | min order 10 |
+| 1.0uF polyester film | [Farnell 2936046](https://uk.farnell.com/kemet/r82ec4100z370k/cap-1uf-100v-film-radial/dp/2936046)| 2 | C7-8 | check footprint if substituting |
+| 10uF >16V radial electrolytic | [Farnell 2917914](https://uk.farnell.com/panasonic/eca2am100i/cap-10uf-100v-alu-elec-radial/dp/2917914) | 1 | C9 | min order 5 |
 
 ## Semiconductors
 

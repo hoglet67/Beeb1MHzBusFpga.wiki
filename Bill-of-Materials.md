@@ -47,7 +47,7 @@
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| 6mm Tactile Switch | | 2 | SW1-2 | |  
+| 6mm Tactile Switch | [RS 758-1941](https://uk.rs-online.com/web/p/tactile-switches/7581941) | 2 | SW1-2 | |  
 | M3 machine screws | | 4 | |
 | M3 nylon standoffs | [CPC PC01656](https://cpc.farnell.com/duratool/d01490/hex-threaded-spacer-m3-nylon66/dp/PC01656) | 4 | |
 

@@ -6,7 +6,7 @@
 | 330R 0.3W metal film resistor |  | 2 | R5-6 | |
 | 1K0 0.3W metal film resistor |  | 6 | R1-4,10-11 | |
 | 10K 0.3W metal film resistor |  | 1 | R7 | |
-| 2K2 8-way resistor network (9 pin) | | 6 | RN1-6  | |
+| 2K2 8-way resistor network (9 pin) | [Farnell 9356916](https://uk.farnell.com/bourns/4609x-101-222lf/resistor-network-2k2/dp/9356916) [Spiratronics](http://spiratronics.com/8-commoned-resistor-network-2k2.html) | 6 | RN1-6  | |
 
 ## Capacitors
 
@@ -34,11 +34,11 @@
 |-------------------|----------|----------|----------|-------|
 | 8 pin IC socket | | 1 | |
 | 20 pin IC socket | | 3 | |
-| 64 way 0.1" SIL socket strip | | 1 | for RN1-RN6 |
+| 64 way 0.1" SIL socket strip | [Farnell 2839818](https://uk.farnell.com/preci-dip/310-87-164-41-001101/connector-rcpt-64pos-1row-2-54mm/dp/2839818) | 1 | for RN1-RN6 |
 | 34 way male IDC connector | | 1 | J1 | either straight or right angled can be used |
-| 2x20 way straight female 0.1" socket | | 2 | J2-3 | |
-| 2x6 way straight female 0.1" socket | | 3 | J10 | | 
-| 2x6 way right-angle female 0.1" socket | | 3 | J4-5,12 | | 
+| 2x20 way straight female 0.1" socket | [Farnell 2827916](https://uk.farnell.com/wurth-elektronik/61304021821/connector-rcpt-40pos-2row-2-54mm/dp/2827916)| 2 | J2-3 | |
+| 2x6 way straight female 0.1" socket | [Farnell 2827902](https://uk.farnell.com/wurth-elektronik/61301221821/connector-rcpt-12pos-2row-2-54mm/dp/2827902) | 3 | J10 | | 
+| 2x6 way right-angle female 0.1" socket | [Farnell 2827956](https://uk.farnell.com/wurth-elektronik/613012243121/connector-rcpt-12pos-2row-2-54mm/dp/2827956) | 3 | J4-5,12 | | 
 | 1x2 way straight male 0.1" header | | 2 | J8-9 | |
 | 2x2 way straight male 0.1" header | | 1 | J11 | |
 | Lumberg 1553-02 RCA Socket | [Farnell 2472275](https://uk.farnell.com/lumberg/1553-02-black/rca-chassis-socket-90deg-2pos/dp/2472275) [RS 909-2235](https://uk.rs-online.com/web/p/rca-connectors/9092235) | 2 | J6-7 | very specific footprint |

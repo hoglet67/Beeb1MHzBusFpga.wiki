@@ -24,8 +24,8 @@
 | SN74LVC245AN | [Farnell 1749756](https://uk.farnell.com/texas-instruments/sn74lvc245an/logic-bus-transcvr-octal-20dip/dp/1749756) | 3 | U1-3 | |
 | IS61WV5128BLL-10TLI 512Kx8 10ns SRAM | [Farnell 2901200](https://uk.farnell.com/integrated-silicon-solution-issi/is61wv5128bll-10tli/sram-4mbit-10ns-tsop-ii-44/dp/2901200) | 1 | U4 | | 
 | MCP4822-E/P SPI DAC | [Farnell 1439413](https://uk.farnell.com/microchip/mcp4822-e-p/12bit-dac-spi-vref-dual-pdip8/dp/1439413) | 1 | U5 | |
-| 0.3mm green LED | 1 | D1 | |
-| 0.3mm red LED | 1 | D2 | |
+| 0.3mm green LED | | 1 | D1 | |
+| 0.3mm red LED | | 1 | D2 | |
 
 
 # Sockets / Connectors
@@ -63,5 +63,4 @@ The 6-pin programming header needs some modification to be accessible when the m
 
 ## Xilinx Programming Cable
 
-* [Xilinx USB Platform Cable Clone](https://www.ebay.co.uk/itm/Xilinx-Platform-USB-Download-Cable-Jtag-Programmer-for-FPGA-CPLD-C-Mod-XC2C64A/281641090853) (eBay seller t-mall2013, price ~£20)
-* 
+Xilinx USB Platform Cable Clone](https://www.ebay.co.uk/itm/Xilinx-Platform-USB-Download-Cable-Jtag-Programmer-for-FPGA-CPLD-C-Mod-XC2C64A/281641090853) (eBay seller t-mall2013, price ~£20)

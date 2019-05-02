@@ -32,11 +32,11 @@
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| 8 pin IC socket | | 1 | |
-| 20 pin IC socket | | 3 | |
+| 8 pin IC socket | [CPC SC06498](https://cpc.farnell.com/unbranded/634008/ic-socket-8-pin-0-3/dp/SC06498) | 1 | |
+| 20 pin IC socket | [ CPC SC06497](https://cpc.farnell.com/unbranded/634020/ic-socket-20-pin-0-3/dp/SC06497) | 3 | |
 | 64 way 0.1" SIL socket strip | [Farnell 2839818](https://uk.farnell.com/preci-dip/310-87-164-41-001101/connector-rcpt-64pos-1row-2-54mm/dp/2839818) | 1 | for RN1-RN6 |
 | 34 way male IDC connector | | 1 | J1 | either straight or right angled can be used |
-| 2x20 way straight female 0.1" socket | [Farnell 2827916](https://uk.farnell.com/wurth-elektronik/61304021821/connector-rcpt-40pos-2row-2-54mm/dp/2827916)| 2 | J2-3 | |
+| 2x20 way straight female 0.1" socket | [Farnell 2827916](https://uk.farnell.com/wurth-elektronik/61304021821/connector-rcpt-40pos-2row-2-54mm/dp/2827916) | 2 | J2-3 | |
 | 2x6 way straight female 0.1" socket | [Farnell 2827902](https://uk.farnell.com/wurth-elektronik/61301221821/connector-rcpt-12pos-2row-2-54mm/dp/2827902) | 3 | J10 | | 
 | 2x6 way right-angle female 0.1" socket | [Farnell 2827956](https://uk.farnell.com/wurth-elektronik/613012243121/connector-rcpt-12pos-2row-2-54mm/dp/2827956) | 3 | J4-5,12 | | 
 | 1x2 way straight male 0.1" header | | 2 | J8-9 | |
@@ -48,8 +48,8 @@
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
 | 6mm Tactile Switch | | 2 | SW1-2 | |  
-| M2.5 machine screws | | 4 | |
-| M2.5 nylon standoffs | | 4 | |
+| M3 machine screws | | 4 | |
+| M3 nylon standoffs | [CPC PC01656](https://cpc.farnell.com/duratool/d01490/hex-threaded-spacer-m3-nylon66/dp/PC01656) | 4 | |
 
 ## FPGA Module
 

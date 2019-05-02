@@ -1,3 +1,10 @@
+## Introduction
+
+This is a bill of materials for the Beeb 1MHz Bus FPGA Adapter board.
+
+Latest schematics are here:
+https://github.com/hoglet67/Beeb1MHzBusFpga/raw/master/kicad/v2/BusAdapter.pdf
+
 ## Resistors
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
@@ -27,8 +34,7 @@
 | 0.3mm green LED | | 1 | D1 | |
 | 0.3mm red LED | | 1 | D2 | |
 
-
-# Sockets / Connectors
+## Sockets / Connectors
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|

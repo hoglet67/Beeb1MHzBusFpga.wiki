@@ -31,8 +31,8 @@ https://github.com/hoglet67/Beeb1MHzBusFpga/raw/master/kicad/v2/BusAdapter.pdf
 | SN74LVC245AN | [Farnell 1749756](https://uk.farnell.com/texas-instruments/sn74lvc245an/logic-bus-transcvr-octal-20dip/dp/1749756) | 3 | U1-3 | |
 | IS61WV5128BLL-10TLI<br/>512Kx8 10ns SRAM | [Farnell 2901200](https://uk.farnell.com/integrated-silicon-solution-issi/is61wv5128bll-10tli/sram-4mbit-10ns-tsop-ii-44/dp/2901200) | 1 | U4 | | 
 | MCP4822-E/P SPI DAC | [Farnell 1439413](https://uk.farnell.com/microchip/mcp4822-e-p/12bit-dac-spi-vref-dual-pdip8/dp/1439413) | 1 | U5 | |
-| 0.3mm green LED | [Farnell 1581123](https://uk.farnell.com/multicomp/mcl034gt/led-3mm-32-green/dp/1581123) | 1 | D1 | [Farnell 1581122](https://uk.farnell.com/multicomp/mcl034gt/led-3mm-32-green/dp/1581122)|
-| 0.3mm red LED | | 1 | D2 | |
+| 0.3mm green LED | [Farnell 1581123](https://uk.farnell.com/multicomp/mcl034gt/led-3mm-32-green/dp/1581123) | 1 | D1 | |
+| 0.3mm red LED | [Farnell 1581122](https://uk.farnell.com/multicomp/mcl034gt/led-3mm-32-green/dp/1581122) | 1 | D2 | |
 
 ## Sockets / Connectors
 

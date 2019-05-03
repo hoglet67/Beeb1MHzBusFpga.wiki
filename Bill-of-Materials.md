@@ -41,7 +41,7 @@ https://github.com/hoglet67/Beeb1MHzBusFpga/raw/master/kicad/v2/BusAdapter.pdf
 | 8 pin IC socket | [CPC SC06498](https://cpc.farnell.com/unbranded/634008/ic-socket-8-pin-0-3/dp/SC06498) | 1 | |
 | 20 pin IC socket | [ CPC SC06497](https://cpc.farnell.com/unbranded/634020/ic-socket-20-pin-0-3/dp/SC06497) | 3 | |
 | 64 way 0.1" SIL socket strip | [Farnell 2839818](https://uk.farnell.com/preci-dip/310-87-164-41-001101/connector-rcpt-64pos-1row-2-54mm/dp/2839818) | 1 | for RN1-RN6 |
-| 34 way male IDC connector | | 1 | J1 | either straight or right angled can be used |
+| 34 way male IDC connector | [Farnell 2217551](https://uk.farnell.com/amphenol/t816134a1r102ceu/header-l-latch-ra-2-54mm-34way/dp/2217551) | 1 | J1 | either straight or right angled can be used |
 | 2x20 way straight female 0.1" socket | [Farnell 2827916](https://uk.farnell.com/wurth-elektronik/61304021821/connector-rcpt-40pos-2row-2-54mm/dp/2827916) | 2 | J2-3 | |
 | 2x6 way straight female 0.1" socket | [Farnell 2827902](https://uk.farnell.com/wurth-elektronik/61301221821/connector-rcpt-12pos-2row-2-54mm/dp/2827902) | 1 | J10 | | 
 | 2x6 way right-angle female 0.1" socket | [Farnell 2827956](https://uk.farnell.com/wurth-elektronik/613012243121/connector-rcpt-12pos-2row-2-54mm/dp/2827956) | 3 | J4-5,12 | | 

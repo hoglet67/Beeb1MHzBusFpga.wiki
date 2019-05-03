@@ -57,6 +57,12 @@ https://github.com/hoglet67/Beeb1MHzBusFpga/raw/master/kicad/v2/BusAdapter.pdf
 | M3 machine screws | | 4 | |
 | M3 nylon standoffs | [CPC PC01656](https://cpc.farnell.com/duratool/d01490/hex-threaded-spacer-m3-nylon66/dp/PC01656) | 4 | |
 
+## Cable Assembly
+
+|  Part Description | Supplier | Quantity | Part Ref | Notes |
+|-------------------|----------|----------|----------|-------|
+| 34-way cable mounting IDC header with strain relief | [Farnell 2215256](https://uk.farnell.com/amphenol/t812134a101ceu/socket-idc-s-relief-2-54mm-34way/dp/2215256) |2 | | |
+| 34-way IDC cable | [Farnell 1207445](https://uk.farnell.com/amphenol-spectra-strip/191-2801-134/ribbon-cable-34way-per-m/dp/1207445)| 1M | | |
 ## FPGA Module
 
 [Xilinx FPGA SPartan 6 XS6SLX9 Core Board](https://www.ebay.com/itm/Xilinx-XC6SLX9-Spartan-6-FPGA-Core-Board-Nano-Size-/111640406811) (eBay seller eepizza, price ~£25)

@@ -56,8 +56,8 @@ Latest schematics are here:
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
 | 6mm Tactile Switch | [Farnell 1656423](https://uk.farnell.com/alps/skhhaka010/switch-spst-0-05a-12v-tht/dp/1656423) [RS 758-1941](https://uk.rs-online.com/web/p/tactile-switches/7581941) | 2 | SW1-2 | min order 10 |  
-| M3 nylon standoffs | [CPC PC01656](https://cpc.farnell.com/duratool/d01490/hex-threaded-spacer-m3-nylon66/dp/PC01656) | 4 | |
-| M3 machine screws | | 4 | |
+| M3 nylon standoffs (10mm) | [Farnell 1733419](https://uk.farnell.com/duratool/d01488/hex-threaded-spacer-nylon66-natural/dp/1733419)[CPC PC01656](https://cpc.farnell.com/duratool/d01490/hex-threaded-spacer-m3-nylon66/dp/PC01656) | 4 | |
+| M3 machine screws (6mm) | [Farnell 1419986](https://uk.farnell.com/tr-fastenings/m3-6-prstmc-z100/screw-steel-bzp-6mm-m3-pk100/dp/1419986)| 4 | pack of 100 |
 
 ## Cable Assembly
 

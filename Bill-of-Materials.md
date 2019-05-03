@@ -3,7 +3,7 @@
 This is a bill of materials for the Beeb 1MHz Bus FPGA Adapter board.
 
 Latest schematics are here:
-https://github.com/hoglet67/Beeb1MHzBusFpga/raw/master/kicad/v2/BusAdapter.pdf
+https://rawcdn.githack.com/hoglet67/Beeb1MHzBusFpga/c6afef5fe41599f7aabae95359ea9b1f95613a65/kicad/v2/BusAdapter.pdf
 
 ## Resistors
 

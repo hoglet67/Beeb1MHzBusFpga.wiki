@@ -43,11 +43,12 @@ https://github.com/hoglet67/Beeb1MHzBusFpga/raw/master/kicad/v2/BusAdapter.pdf
 | 64 way 0.1" SIL socket strip | [Farnell 2839818](https://uk.farnell.com/preci-dip/310-87-164-41-001101/connector-rcpt-64pos-1row-2-54mm/dp/2839818) | 1 | for RN1-RN6 |
 | 34 way male IDC connector | [Farnell 2217551](https://uk.farnell.com/amphenol/t816134a1r102ceu/header-l-latch-ra-2-54mm-34way/dp/2217551) | 1 | J1 | either straight or right angled can be used |
 | 2x20 way straight female 0.1" socket | [Farnell 2827916](https://uk.farnell.com/wurth-elektronik/61304021821/connector-rcpt-40pos-2row-2-54mm/dp/2827916) | 2 | J2-3 | |
-| 2x6 way straight female 0.1" socket | [Farnell 2827902](https://uk.farnell.com/wurth-elektronik/61301221821/connector-rcpt-12pos-2row-2-54mm/dp/2827902) | 1 | J10 | | 
 | 2x6 way right-angle female 0.1" socket | [Farnell 2827956](https://uk.farnell.com/wurth-elektronik/613012243121/connector-rcpt-12pos-2row-2-54mm/dp/2827956) | 3 | J4-5,12 | | 
-| 1x2 way straight male 0.1" header | | 2 | J8-9 | |
-| 2x2 way straight male 0.1" header | | 1 | J11 | |
 | Lumberg 1553-02 RCA Socket | [Farnell 2472275](https://uk.farnell.com/lumberg/1553-02-black/rca-chassis-socket-90deg-2pos/dp/2472275) [RS 909-2235](https://uk.rs-online.com/web/p/rca-connectors/9092235) | 2 | J6-7 | very specific footprint |
+| 1x2 way straight male 0.1" header | [Farnell 1593411](https://uk.farnell.com/multicomp/2211s-02g/header-1-row-vert-2way/dp/1593411)| 4 | J8-9,J11 | min order 50 |
+| 2x6 way straight female 0.1" socket | [Farnell 2827902](https://uk.farnell.com/wurth-elektronik/61301221821/connector-rcpt-12pos-2row-2-54mm/dp/2827902) | 1 | J10 | | 
+| 1x3 way straight male 0.1" header | [Farnell 1593412](https://uk.farnell.com/multicomp/2211s-03g/header-1-row-vert-3way/dp/1593412)| 2 | J13 | min order 50 |
+| 1x2 way straight female 0.1" header | [Farnell 1593458](https://uk.farnell.com/multicomp/2212s-02sg-85/receptacle-tht-vertical-2-54mm/dp/1593458) | 2 | J14 | min order 50 |
 
 ## Miscellaneous
 

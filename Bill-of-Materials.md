@@ -54,9 +54,9 @@ https://github.com/hoglet67/Beeb1MHzBusFpga/raw/master/kicad/v2/BusAdapter.pdf
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| 6mm Tactile Switch | [RS 758-1941](https://uk.rs-online.com/web/p/tactile-switches/7581941) | 2 | SW1-2 | |  
-| M3 machine screws | | 4 | |
+| 6mm Tactile Switch | [Farnell 1656423](https://uk.farnell.com/alps/skhhaka010/switch-spst-0-05a-12v-tht/dp/1656423) [RS 758-1941](https://uk.rs-online.com/web/p/tactile-switches/7581941) | 2 | SW1-2 | min order 10 |  
 | M3 nylon standoffs | [CPC PC01656](https://cpc.farnell.com/duratool/d01490/hex-threaded-spacer-m3-nylon66/dp/PC01656) | 4 | |
+| M3 machine screws | | 4 | |
 
 ## Cable Assembly
 

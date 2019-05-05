@@ -65,6 +65,15 @@ Latest schematics are here:
 |-------------------|----------|----------|----------|-------|
 | 34-way cable mounting IDC header with strain relief | [Farnell 2215256](https://uk.farnell.com/amphenol/t812134a101ceu/socket-idc-s-relief-2-54mm-34way/dp/2215256) |2 | | |
 | 34-way IDC cable | [Farnell 1207445](https://uk.farnell.com/amphenol-spectra-strip/191-2801-134/ribbon-cable-34way-per-m/dp/1207445)| 1M | | |
+
+## Accessories
+
+|  Part Description | Supplier | Quantity | Part Ref | Notes |
+|-------------------|----------|----------|----------|-------|
+| Digilent PModVGA adapter | [Farnell 2768189](https://uk.farnell.com/digilent/410-345/pmod-board-video-graphics-array/dp/2768189) | 1 | | |
+
+This supports designs that provide VGA Output (e.g. the [DSP Fractal Renderer](https://github.com/hoglet67/DSPFract/)).
+
 ## FPGA Module
 
 [Xilinx FPGA SPartan 6 XS6SLX9 Core Board](https://www.ebay.com/itm/Xilinx-XC6SLX9-Spartan-6-FPGA-Core-Board-Nano-Size-/111640406811) (eBay seller eepizza, price ~£25)
@@ -74,14 +83,6 @@ The 6-pin programming header needs some modification to be accessible when the m
 - desolder the header and replace with a right angle version
 - carefully bend the existing header so the pins are at a right angle
 - message the seller when ordering and ask that the board be supplied with just this header unfitted
-
-## Accessories
-
-|  Part Description | Supplier | Quantity | Part Ref | Notes |
-|-------------------|----------|----------|----------|-------|
-| Digilent PModVGA adapter | [Farnell 2768189](https://uk.farnell.com/digilent/410-345/pmod-board-video-graphics-array/dp/2768189) | 1 | | |
-
-This supports designs that provide VGA Output (e.g. the [DSP Fractal Renderer](https://github.com/hoglet67/DSPFract/)).
 
 ## Xilinx Programming Cable
 

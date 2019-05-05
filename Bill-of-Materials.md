@@ -75,6 +75,14 @@ The 6-pin programming header needs some modification to be accessible when the m
 - carefully bend the existing header so the pins are at a right angle
 - message the seller when ordering and ask that the board be supplied with just this header unfitted
 
+## Accessories
+
+|  Part Description | Supplier | Quantity | Part Ref | Notes |
+|-------------------|----------|----------|----------|-------|
+| Digilent PModVGA adapter | [Farnell 2768189](https://uk.farnell.com/digilent/410-345/pmod-board-video-graphics-array/dp/2768189) | 1 | | |
+
+This supports designs that provide VGA Output (e.g. the [DSP Fractal Renderer](https://github.com/hoglet67/DSPFract/)).
+
 ## Xilinx Programming Cable
 
 [Xilinx USB Platform Cable Clone](https://www.ebay.co.uk/itm/Xilinx-Platform-USB-Download-Cable-Jtag-Programmer-for-FPGA-CPLD-C-Mod-XC2C64A/281641090853) (eBay seller t-mall2013, price ~£20)

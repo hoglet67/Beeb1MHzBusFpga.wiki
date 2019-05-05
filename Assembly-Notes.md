@@ -36,7 +36,7 @@ At this point, before fitting the switches, clean as much flux off the board usi
 
 Fit the two tactile switches.
 
-## Testing
+## Initial Testing
 
 At this point, no links or ICs should be fitted, and the adapter should not be plugged into the Beeb.
 
@@ -69,12 +69,11 @@ The final steps are:
 - Check the LEDs behave as before
 - Remove the USB cable
 
-## Powering the board normally
+## Powering the board in normal use
 
-The Adapter + FPGA Module can be power in one of two ways
-
+The Adapter + FPGA Module can be powered in one of two ways:
 1. Take 5V from the Beeb to the centre pin of J13 on the adapter
-2. From the USB port on the module
+1. From the USB port on the module
 
 I prefer option (1), as it means the Beeb and the Adaptor/FPGA module power on and off at the same time. A suitable source of 5V is the tube connector, or the user port connector, using a long "dupont" style wire.
 

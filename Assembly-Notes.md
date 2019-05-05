@@ -34,4 +34,108 @@ It's recommended to assemble in the following order
 
 At this point, before fitting the switches, clean as much flux off the board using IPA. I find that if IPA/flux gets inside the switches it can make them unreliable.
 
-Finally, fit the two tactile switches.
+Fit the two tactile switches.
+
+## Testing
+
+At this point, no links or ICs should be fitted, and the adapter should not be plugged into the Beeb.
+
+I typically do things in the following order
+
+- Separate the FPGA module from the adapter
+- Attach the Xilinx programming cable to the JTAG connector on the FPGA module
+- Apply power to the FPGA module via the USB connector (the LED on the programming cable should be green)
+- Start iMPACT
+- Program a design (e.g. the [Music5000_lx9core.mcs](https://github.com/hoglet67/Music5000/raw/master/releases/latest/Music5000_lx9core.mcs) file) into the W25Q32BV EEPROM
+- Remove the USB cable
+- Remove the programming cable
+- Plug the FPGA module into the adapter
+- Apply power to the FPGA module via the USB connector
+
+At this point:
+- The red power LED should be lit
+- The green user LED should be off
+- Pressing either SW1 or SW2 should cause the green user LED to come on
+- You should be able to measure approx 3.3V between pins 10 and 20 of U1, U2, U3
+- Remove the USB cable
+
+The final steps are:
+- Insert the 74LVC245 level shifters (U1,2,3)
+- Insert the MCP4822 SPI DAC (U5)
+- Insert the resistors networks (RN1.6) (pin 1 is marked with a dot, and this should go to end of the socket with the square solder pad). All face the same way.
+- Fit jumpers to J8 (IRQ) and J9 (NMI)
+- Fit the four M3 nylon standoffs with suitable M3 machine screws
+- Apply power to the FPGA module via the USB connector
+- Check the LEDs behave as before
+- Remove the USB cable
+
+## Powering the board normally
+
+The Adapter + FPGA Module can be power in one of two ways
+
+1. Take 5V from the Beeb to the centre pin of J13 on the adapter
+2. From the USB port on the module
+
+I prefer option (1), as it means the Beeb and the Adaptor/FPGA module power on and off at the same time. A suitable source of 5V is the tube connector, or the user port connector, using a long "dupont" style wire.
+
+With (2), it's best to power on and off in the following order:
+- Apply power to the USB port on the module
+- Switch the beeb on
+- Do stuff....
+- Switch the beeb off
+- Remove power from the USB port on the module
+
+If you turn the Beeb on without the module powered, you may find the Beeb crashes. It's also possible the FPGA module could be damaged, but I think this is unlikely. But best avoid this all the same!
+
+
+
+## Initial testing on the Beeb
+
+This assumes power option (1) above:
+- Connect the adapter to the Beeb with a 34-way IDC Cable. Make sure pin 1 (normally the red side of the cable) is closes to the two links (J8/9).
+- Connect a power cable from pin 39 of the tube socket to the centre pin of J13
+- Connect a suitable amplfied set of speakers to the two phono connectors
+- Power on the Beeb
+
+If all goes well, this point you should see an Owl logo on the Beeb
+
+(Add photo)
+
+## Running the Music 5000 software
+
+This assumes a Master:
+- Download and make available (either on a real floppy, or on a SD card file system) this [SSD image](https://github.com/stardot/b-em/blob/master/discs/Music5plus3000.ssd)
+- Boot the disc
+- It will load the AMPLE ROMs into sideways RAM and then reset
+- Boot the disc again
+- It will start AMPLE
+- Select the Load program option
+- Enter "ppach" as the filename
+- Select the Run program option
+- You should hear some nice classical music in stereo
+
+## Running the DSP Fractal rendering demo
+
+The above has tested everything apart from the SRAM chip. The DSP Fractal demo is a good test of this.
+
+Do the following steps:
+- Power off the Beeb (and adapter board)
+- Connect a Digilent PmodVGA VGA adapter into Pmod PM0/1
+- Connect this to a monitor
+- Connect the programming cable to the FPGA module
+- Download and make available (either on a real floppy, or on a SD card file system) this [SSD image](https://github.com/hoglet67/DSPFract/raw/master/releases/latest/269.ssd)
+- Power on the Beeb (and adapter board)
+- The OWL logo should still appear if you have the Music 5000 design loaded
+- Start iMPACT
+- Program the [dsp_fractal_lx9core.mcs](https://github.com/hoglet67/DSPFract/raw/master/releases/latest/dsp_fractal_lx9core.mcs) file into the W25Q32BV EEPROM
+- Once programmed, you should see a Mandelbrot set appear on the VGA monitor
+- LOAD and RUN the program MANDEL3 from the above disc image (269.ssd)
+- This allows you to move around
+
+The keys are as follows:
+- Cursor keys to move up/down/left/roght
+- Z and X to zoom in/out
+- < and > to change palette
+- A and S to change the max iterations (larger values are slower)
+
+

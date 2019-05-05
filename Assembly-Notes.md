@@ -1,23 +1,26 @@
-## Preparation
+## Introduction
 
-Start by giving the board a quick clean with IPA
+This page covers:
+- Assembling the Beeb 1MHz Bus FPGA Adaptor
+- Initial testing
+- Testing with Music 5000 on the Beeb/Master
+- Testing with DSP Fractal Renderer on the Beeb/Master
+
+_Important: The silk screen shows the FPGA module connectors (J2,3,10,14) mounted on the component side of the adaptor board. This is correct for how the FPGA module is normally supplied by eepizza (with its connectors on the same side as the FPGA). However, if you have ordered the FPGA module in the other configuration (with its connectors on the opposite side to the FPGA), then you need to fit the FPGA modules connectors on the solder side of the adaptor board. Otherwise, the module will notfit!_
 
 ## Assembly
 
-_Important note - the silk screen shows the FPGA module connectors (J2,3,10,14) on the component side of the adaptor board. This is correct for the way the that eepizza board is normally supplied (with its connectors on the same side as the FPGA). However, if you have ordered the board in the other configuration (with its connectors on the opposite side to the FPGA), then you need to fit the FPGA modules connectors on the solder side of the adaptor board. Otherwise, it won't fit!_
+Start by giving the board a quick clean on both sides with IPA
 
-if your FPGA board has it's connectors soldered to the opposite side than the FPGA, the y
-
-It's recommended to assemble in the following order
-
-- The surface mount 512KX8 SRAM (U4)
+It's then recommended to assemble in the following order
+- The surface mount 512Kx8 SRAM IC (U4)
 - 100R resistors (R8,9)
 - 330R resistors (R5,6)
-- 1K resistors (R1,2,3,4,10,11)
+- 1K0 resistors (R1,2,3,4,10,11)
 - 10K resistor (R7)
-- 0.1uF axial decouplig capacitors (C1,2,3 on the reverse of the board)
-- 0.1uF axial decouplig capacitors (C4)
-- 0.1uF axial decouplig capacitors (C5,6). One side of these is above the SRAM chip and mus be soldered from the top. Bend the lead and cut it just long enough to go about half way through the board. Solder from the top side, using the minimal amount of solder to get a good joint.
+- 0.1uF axial decoupling capacitors (C1,2,3 mounted on the solder side)
+- 0.1uF axial decoupling capacitors (C4)
+- 0.1uF axial decoupling capacitors (C5,6). One side of these is above the SRAM chip and must be soldered from the top. Bend the lead and cut it just long enough to go about half way through the board. Solder from the top side, using the minimal amount of solder to get a good joint.
 - SIL socket strips (for the resistor networks)
 - IC Sockets (for U1,2,3,5)
 - LEDs - the cathode (short leg) goes in the square pad connected to ground. I use green for the user LED and red for the power LED.
@@ -29,7 +32,7 @@ It's recommended to assemble in the following order
 - 2x17 way IDC connector (J1)
 - 2N3904 transistors (Q1,2)
 - 1uF capacitors (C7,C8)
-- 10uF capacitor (long lead (+) to the square pad)
+- 10uF electrolytic capacitor - long lead (+) goes in the square pad
 - phono connectors (J6,7)
 
 At this point, before fitting the switches, clean as much flux off the board using IPA. I find that if IPA/flux gets inside the switches it can make them unreliable.
@@ -38,28 +41,27 @@ Fit the two tactile switches.
 
 ## Initial Testing
 
-At this point, no links or ICs should be fitted, and the adapter should not be plugged into the Beeb.
+_Important: At this point, no links or ICs should be fitted, and the adapter should not be plugged into the Beeb._
 
-I typically do things in the following order
-
+Do the following:
 - Separate the FPGA module from the adapter
 - Attach the Xilinx programming cable to the JTAG connector on the FPGA module
 - Apply power to the FPGA module via the USB connector (the LED on the programming cable should be green)
 - Start iMPACT
-- Program a design (e.g. the [Music5000_lx9core.mcs](https://github.com/hoglet67/Music5000/raw/master/releases/latest/Music5000_lx9core.mcs) file) into the W25Q32BV EEPROM
+- Program the [Music5000_lx9core.mcs](https://github.com/hoglet67/Music5000/raw/master/releases/latest/Music5000_lx9core.mcs) file into the W25Q32BV EEPROM
 - Remove the USB cable
 - Remove the programming cable
 - Plug the FPGA module into the adapter
 - Apply power to the FPGA module via the USB connector
 
 At this point:
-- The red power LED should be lit
+- The red power LED should be on
 - The green user LED should be off
 - Pressing either SW1 or SW2 should cause the green user LED to come on
 - You should be able to measure approx 3.3V between pins 10 and 20 of U1, U2, U3
 - Remove the USB cable
 
-The final steps are:
+The assembly final steps are:
 - Insert the 74LVC245 level shifters (U1,2,3)
 - Insert the MCP4822 SPI DAC (U5)
 - Insert the resistors networks (RN1.6) (pin 1 is marked with a dot, and this should go to end of the socket with the square solder pad). All face the same way.
@@ -72,26 +74,24 @@ The final steps are:
 ## Powering the board in normal use
 
 The Adapter + FPGA Module can be powered in one of two ways:
-1. Take 5V from the Beeb to the centre pin of J13 on the adapter
-1. From the USB port on the module
+1. Using 5V from somewhere on the Beeb to the centre pin of J13 on the adapter
+1. Using the USB port on the FPGA module
 
 I prefer option (1), as it means the Beeb and the Adaptor/FPGA module power on and off at the same time. A suitable source of 5V is the tube connector, or the user port connector, using a long "dupont" style wire.
 
 With (2), it's best to power on and off in the following order:
-- Apply power to the USB port on the module
+- Apply power to the USB port on the FPGA module
 - Switch the beeb on
 - Do stuff....
 - Switch the beeb off
-- Remove power from the USB port on the module
+- Remove power from the USB port on the FPGA module
 
-If you turn the Beeb on without the module powered, you may find the Beeb crashes. It's also possible the FPGA module could be damaged, but I think this is unlikely. But best avoid this all the same!
+If you turn the Beeb on without the FPGA module powered, you may find the Beeb crashes. It's also possible the FPGA module could be damaged, but I think this is unlikely. But best avoid this all the same!
 
-
-
-## Initial testing on the Beeb
+## Initial testing on a Beeb/Master
 
 This assumes power option (1) above:
-- Connect the adapter to the Beeb with a 34-way IDC Cable. Make sure pin 1 (normally the red side of the cable) is closes to the two links (J8/9).
+- Connect the adapter to the Beeb with a 34-way IDC Cable. Make sure pin 1 (normally the red side of the cable) is closest to the two links (J8/9).
 - Connect a power cable from pin 39 of the tube socket to the centre pin of J13
 - Connect a suitable amplfied set of speakers to the two phono connectors
 - Power on the Beeb
@@ -100,7 +100,9 @@ If all goes well, this point you should see an Owl logo on the Beeb
 
 (Add photo)
 
-## Running the Music 5000 software
+## Running the Music 5000 software (Master only)
+
+TODO: Add instructions for a Beeb
 
 This assumes a Master:
 - Download and make available (either on a real floppy, or on a SD card file system) this [SSD image](https://github.com/stardot/b-em/blob/master/discs/Music5plus3000.ssd)

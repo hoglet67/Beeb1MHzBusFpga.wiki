@@ -7,7 +7,7 @@ It supports the following features:
 - 8K of Video RAM
 - Atom 2K15 compatible RamRom card (with 8 soft loadable paged ROMs)
 - AtoMMC2 (using a soft AVR core running at 32MHz)
-- AtomGodilVideo providing VGA output, including 80x40 text mode and lots more goodies
+- AtomGodilVideo providing VGA output, including 80x40 text mode and [lots more goodies](https://github.com/hoglet67/AtomGodilVideo/wiki).
 - UART, upto 115200 baud
 - SID Audio
 

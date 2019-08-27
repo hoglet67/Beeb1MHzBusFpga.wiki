@@ -81,8 +81,8 @@ Hopefully some photos will make this clear:
 [[images/IMG_1747.JPG]]
 [[images/IMG_1744.JPG]]
 
-I just looked on ebay and couldn't see any identical modules. However, this one should do th job:
-https://www.ebay.co.uk/itm/61F8-D899-USB-Memory-Module-Kit-Adapter-Storage-Components-for-Arduino-SD-Card/303222061923
+I just looked on ebay and couldn't see any identical modules. However, [this one](https://www.ebay.co.uk/itm/61F8-D899-USB-Memory-Module-Kit-Adapter-Storage-Components-for-Arduino-SD-Card/303222061923
+) should work.
 
 The SD Card should be freshly formatted with FAT32, and the you can unzio the latest version of the [Atom Software Archive](https://github.com/hoglet67/AtomSoftwareArchive/releases).
 

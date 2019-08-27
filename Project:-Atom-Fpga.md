@@ -1,10 +1,5 @@
 # Introduction
 
-[[images/IMG_1661.JPG]]
-[[images/IMG_1662.JPG]]
-[[images/IMG_1664.JPG]]
-[[images/IMG_1665.JPG]]
-
 This project is a full implementation of AtomFpga for the Beeb 1MHz Bus FPGA Adapter board.
 
 It supports the following features:
@@ -16,7 +11,12 @@ It supports the following features:
 - UART, upto 115200 baud
 - SID Audio
 
-No connection to the Beeb is required.
+No connection to the 1MHz Bus Port is required.
+
+[[images/IMG_1661.JPG]]
+[[images/IMG_1662.JPG]]
+[[images/IMG_1664.JPG]]
+[[images/IMG_1665.JPG]]
 
 # FPGA Design
 

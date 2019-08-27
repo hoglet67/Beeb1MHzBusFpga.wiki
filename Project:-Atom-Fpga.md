@@ -21,7 +21,9 @@ No connection to the 1MHz Bus Port is required.
 There is a binary build of the FPGA design here:
 https://github.com/hoglet67/AtomFpga/blob/master/xilinx/release/AtomFpga_BeebAdapter.mcs
 
-This .mcs file contains both the FPGA bitstream and the initial set of ROMs
+This .mcs file contains both the FPGA bitstream and the initial set of ROMs. This should be programmed into the FLASH EEPROM on the eepizza board in the normal manner.
+
+Note: because this design also uses stores the Atom ROM data in the EEPROM, it's not possible to run it simply by uploading a .bit file to the FPGA. The .mcs file must be programmed to the EEPROM.
 
 # Connections
 
@@ -46,14 +48,14 @@ The PS/2 keyboard connections are as follows:
 * PS/2 pin 5 CLK connects to PMOD 1.6
 * PS/2 pin 6 N/C
 
-I soldered an additional socket onto the bottom of the the PMod VGA to make detaching the keyboard easier. I then made up a custom adapter that used a standard PS/2 socket and a short length of ribbon cable.
+I soldered an additional socket onto the bottom of the the PMod VGA adapter to make detaching the keyboard easier. I then made up a custom adapter that used a standard PS/2 socket and a short length of ribbon cable.
 
 Hopefully some photos will make this clear:
 [[images/IMG_1740.JPG]]
 [[images/IMG_1741.JPG]]
 [[images/IMG_1745.JPG]]
 
-Important note: The PMOD inputs are not 5V tolerant, so the keyboard must be powered off 3V3. Some keyboards are happy with this, some are not. I'm using a HP Model SK-2880. These are widely available.
+Important note: The PMOD inputs are not 5V tolerant, so the keyboard must be powered off 3V3. Some keyboards are happy with this, some are not. I'm using a HP Model SK-2880 which works reliably from 3V3. These are widely available.
 
 ## SD Card
 
@@ -78,6 +80,9 @@ Hopefully some photos will make this clear:
 [[images/IMG_1742.JPG]]
 [[images/IMG_1747.JPG]]
 [[images/IMG_1744.JPG]]
+
+I just looked on ebay and couldn't see any identical modules. However, this one should do th job:
+https://www.ebay.co.uk/itm/61F8-D899-USB-Memory-Module-Kit-Adapter-Storage-Components-for-Arduino-SD-Card/303222061923
 
 The SD Card should be freshly formatted with FAT32, and the you can unzio the latest version of the [Atom Software Archive](https://github.com/hoglet67/AtomSoftwareArchive/releases).
 

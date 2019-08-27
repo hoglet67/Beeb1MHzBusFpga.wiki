@@ -15,8 +15,6 @@ No connection to the 1MHz Bus Port is required.
 
 [[images/IMG_1661.JPG]]
 [[images/IMG_1662.JPG]]
-[[images/IMG_1664.JPG]]
-[[images/IMG_1665.JPG]]
 
 # FPGA Design
 
@@ -119,6 +117,8 @@ Two of my favourite demos are:
 
 The Clear 4 full screen version of Bad Apple is best run at 8MHz. Switch to 8MHz first, then load the program, otherwise the SID sound track runs too fast.
 
+[[images/IMG_1664.JPG]]
+[[images/IMG_1665.JPG]]
 
 
 

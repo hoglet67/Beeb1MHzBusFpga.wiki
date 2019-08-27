@@ -1,5 +1,10 @@
 # Introduction
 
+[[images/IMG_1161.JPG]]
+[[images/IMG_1162.JPG]]
+[[images/IMG_1164.JPG]]
+[[images/IMG_1165.JPG]]
+
 This project is a full implementation of AtomFpga for the Beeb 1MHz Bus FPGA Adapter board.
 
 It supports the following features:
@@ -49,6 +54,10 @@ I then made up a custom adapter that used a standard PS/2 socket and a short len
 
 Hopefully some photos will make this clear:
 
+[[images/IMG_1740.JPG]]
+[[images/IMG_1741.JPG]]
+[[images/IMG_1745.JPG]]
+
 ## SD Card
 
 The SD Card plugs into the top row of PM2. 
@@ -69,3 +78,6 @@ Physically, the 5 pins (GND, MISO, SCK, MOSI, CS) connects directly, and the fin
 
 Hopefully some photos will make this clear:
 
+[[images/IMG_1742.JPG]]
+[[images/IMG_1747.JPG]]
+[[images/IMG_1744.JPG]]

@@ -23,7 +23,7 @@ https://github.com/hoglet67/AtomFpga/blob/master/xilinx/release/AtomFpga_BeebAda
 
 This .mcs file contains both the FPGA bitstream and the initial set of ROMs. This should be programmed into the FLASH EEPROM on the eepizza board in the normal manner.
 
-Note: because this design also uses stores the Atom ROM data in the EEPROM, it's not possible to run it simply by uploading a .bit file to the FPGA. The .mcs file must be programmed to the EEPROM.
+Note: because this design also stores the Atom ROM data in the EEPROM, it's not possible to run it simply by uploading a .bit file to the FPGA. The .mcs file must be programmed to the EEPROM.
 
 # Connections
 

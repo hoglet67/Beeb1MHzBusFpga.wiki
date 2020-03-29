@@ -38,8 +38,8 @@ Pin 6 (3V3)     NOT CONNECTED
 ```
 On the FPGA board, pin 1 of the JTAG connector has a square pad.
 
-Here is a the pin numbering of the Pi GPIO connector:
-https://raspi.tv/wp-content/uploads/2014/07/Raspberry-Pi-GPIO-pinouts.png
+[Here](https://raspi.tv/wp-content/uploads/2014/07/Raspberry-Pi-GPIO-pinouts.png
+) is a the pin numbering of the Pi GPIO connector.
 
 IMPORTANT: DO NOT CONNECT PIN 6 (3V3)
 
@@ -73,6 +73,7 @@ Info : JTAG tap: xc6s.tap tap/device found: 0x24001093 (mfg: 0x049 (Xilinx), par
 Warn : gdb services need one or more targets defined
 loaded file frame_buffer.bit to pld device 0 in 11s 54987us
 ```
+At the end of this process, the FPGA should be running the new bitstream.
 
 ## Example 2: Programming a .bin file into FLASH
 
@@ -124,6 +125,8 @@ read 340604 bytes from file frame_buffer.bin and flash bank 0 at offset 0x000000
 contents match
 shutdown command invoked
 ```
+At the end of this process, the FPGA should reconfigure and be running the new bitstream.
+
 If you get the following error, then you have a mismatch between openocd and the bscan file.
 ```
 Error: Unknown flash device (ID 0x00ffffff)
@@ -147,5 +150,5 @@ For the Pi 4, you need to copy the one of the above files, and change the follow
 bcm2835gpio_peripheral_base 0xFE000000
 bcm2835gpio_speed_coeffs 236181 60
 ```
-(I've not tested this)
+(I've only tested an Pi 1B myself)
 

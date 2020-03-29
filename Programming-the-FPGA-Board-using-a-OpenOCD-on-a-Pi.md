@@ -35,14 +35,14 @@ Pin 4 (TCK) <=> Pin 23 (GPIO 11)
 Pin 5 (0V)  <=> Pin 20 (0V)
 Pin 6 (3V3)     NOT CONNECTED
 ```
-IMPORTANT: DO NOT CONNECT PIN 6 (3V3)
-
-IMPORTANT: If you are doing this "hot" (i.e. with both boards powered), connect the 0V wire first.
+On the FPGA board, pin 1 of the JTAG connector has a square pad.
 
 Here is a the pin numbering of the Pi GPIO connector:
 https://raspi.tv/wp-content/uploads/2014/07/Raspberry-Pi-GPIO-pinouts.png
 
-On the FPGA board, pin 1 of the JTAG connector has a square pad.
+IMPORTANT: DO NOT CONNECT PIN 6 (3V3)
+
+IMPORTANT: If you are doing this "hot" (i.e. with both boards powered), connect the 0V wire first.
 
 ## Example: Programming a .bit file into FPGA "ram"
 

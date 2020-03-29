@@ -18,7 +18,7 @@ sudo apt-get install openocd
 
 ## Create a local configuration file
 
-Create a file called local.cfg with the following contents:
+Create a file in the current directory called local.cfg with the following contents:
 ```
 interface bcm2835gpio
 bcm2835gpio_trst_num 7

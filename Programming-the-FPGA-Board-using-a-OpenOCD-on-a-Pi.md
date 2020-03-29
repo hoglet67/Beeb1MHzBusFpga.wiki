@@ -1,6 +1,6 @@
 ## Introduction
 
-This page contains notes on programming the FPGA eepizza board using a Raspberry Pi.
+This page contains notes on programming the eepizza FPGA board using a Raspberry Pi.
 
 (I'm using a Raspberry Pi 1B. See notes at the end for other Pi Models)
 

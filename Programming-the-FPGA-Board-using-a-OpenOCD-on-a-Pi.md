@@ -12,6 +12,7 @@ Start with a recent release of Raspbian, logged in as the pi user.
 
 Install openocd:
 ```
+sudo apt-get update
 sudo apt-get install openocd
 ```
 

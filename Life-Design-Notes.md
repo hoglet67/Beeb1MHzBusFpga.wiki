@@ -29,6 +29,8 @@ This is working well, but there are a few topological issues:
 
 **Sequence of Rows:**
 ```
+        Mem Read           Mem Write
+        --------           ---------
         Row N-1
 Video   Row 0
 Video   Row 1           ==> Row N (spare)
@@ -65,3 +67,5 @@ Col 0
 Write Data Out <== [8x 3x3 Life Cells]
                     (bits 16..7)
 ```
+Write Delay is ~ N + 5 bytes 
+Make this byte wide with a clock enable

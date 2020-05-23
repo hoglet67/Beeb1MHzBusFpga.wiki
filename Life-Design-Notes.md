@@ -33,14 +33,13 @@ This is working well, but there are a few topological issues:
         --------           ---------
         Row N-1
 Video   Row 0
-Video   Row 1           ==> Row N (spare)
+Video   Row 1           ==> Row 0 (*)
 Video   Row 2           ==> Row 1
         ...
 Video   Row N-2         ==> Row N-3
 Video   Row N-1         ==> Row N-2
         Row 0           ==> Row N-1
-        Row N (spare)   ==> Row 0
-```
+NR```
 **Sequence of Cols:**
 ```
 (N+2) bytes

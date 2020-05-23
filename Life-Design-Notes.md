@@ -29,27 +29,29 @@ This is working well, but there are a few topological issues:
 
 **Sequence of Rows:**
 ```
+(NR+2) rows active
         Mem Read           Mem Write
         --------           ---------
-        Row N-1
 Video   Row 0
-Video   Row 1           ==> Row 0 (*)
+Video   Row 1           ==> Row 0
 Video   Row 2           ==> Row 1
         ...
-Video   Row N-2         ==> Row N-3
-Video   Row N-1         ==> Row N-2
-        Row 0           ==> Row N-1
-NR```
+Video   Row NR-2        ==> Row NR-3
+Video   Row NR-1        ==> Row NR-2
+        Row 0           ==> Row NR-1        
+        Row NR-1
+```
 **Sequence of Cols:**
 ```
-(N+2) bytes
-Col N-1
+(NC+2) cols active
+
 Col 0
 Col 1
 ...
-Col N-2
-Col N-1
+Col NC-2
+Col NC-1
 Col 0
+Col NC-1
 ```
 **Life Engine Sketch:**
 ```

@@ -54,6 +54,7 @@ Col 1
 Col NC-2
 Col NC-1
 Col 0
+       <====== Row Increments at this point
 Col NC-1
 ```
 **Life Engine Sketch:**

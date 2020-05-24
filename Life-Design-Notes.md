@@ -33,16 +33,16 @@ This is working well, but there are a few topological issues:
 
         Mem Read           Mem Write
         --------           ---------
+        Row NR-1
 Video   Row 0
 Video   Row 1           ==> Row 0 (*)
 Video   Row 2           ==> Row 1
         ...
 Video   Row NR-2        ==> Row NR-3
 Video   Row NR-1        ==> Row NR-2
-        Row 0           ==> Row NR-1 (bank switch here)       
-        Row NR-1
+        Row 0           ==> Row NR-1 
 ```
-(*) Minimally, writes to Row 0 need to be double buffered, so when it's re-read at the end, the original data is seen. Bank switching should happen after processing the row indicated above.
+(*) Minimally, writes to Row 0 need to be double buffered, so when it's re-read at the end, the original data is seen. Bank switching should happen after the last write has happened.
 
 **Sequence of Cols:**
 ```

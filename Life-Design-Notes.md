@@ -29,7 +29,8 @@ This is working well, but there are a few topological issues:
 
 **Sequence of Rows:**
 ```
-(NR+2) rows active
+(NR+2) rows active (the first and last row need to be read twice)
+
         Mem Read           Mem Write
         --------           ---------
 Video   Row 0
@@ -45,7 +46,7 @@ Video   Row NR-1        ==> Row NR-2
 
 **Sequence of Cols:**
 ```
-(NC+2) cols active
+(NC+2) cols active  (the first and last col need to be read twice)
 
 Col 0
 Col 1

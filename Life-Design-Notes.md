@@ -78,6 +78,12 @@ Make this byte wide with a clock enable
 **Double Buffering and where to switch:**
 
 ```
+Upper/Lower case distinguised the two buffers being used
+
+* indicate here bank switching as to occur (only after the writes have completed)
+
+. indicates inactive parts of the frame during h/v blanking
+
 (start of visible frame 0)
 A0 A1 A2 A3 A4 A5 A0 ..... B5
 B0 B1 B2 B3 B4 B5 B0 ..... C5 -> a0...a5
@@ -86,9 +92,9 @@ D0 D1 D2 D3 D4 D5 D0 ..... E5 -> c0...c5
 E0 E1 E2 E3 E4 E5 E0 ..... F5 -> d0...d0
 F0 F1 F2 F3 F4 F5 F0 ..... A5 -> e0...e5
 A0 A1 A2 A3 A4 A5 A0 ..*.. f5 -> f0...f5
-...
-...
-...
+.
+.
+.
 f0 f1 f2 f3 f4 f5 f0 ..... a5
 (start of visible frame 1)
 a0 a1 a2 a3 a4 a5 a0 ..... b5
@@ -98,9 +104,9 @@ d0 d1 d2 d3 d4 d5 d0 ..... e5 -> C0...C5
 e0 e1 e2 e3 e4 e5 e0 ..... f5 -> D0...D0
 f0 f1 f2 f3 f4 f5 f0 ..... a5 -> E0...E5
 a0 a1 a2 a3 a4 a5 a0 ..*.. B5 -> F0...F5
-...
-...
-...
+.
+.
+.
 F0 F1 F2 F3 F4 F5 F0 A5
 (start of visible frame 2)
 A0 A1 A2 A3 A4 A5 A0 ..... B5

@@ -71,5 +71,6 @@ Col NC-1
 Write Data Out <== [8x 3x3 Life Cells]
                     (bits 16..7)
 ```
-Write Delay is ~ N + 5 bytes 
+Pipeline Delay is 3 clocks from Read Data to Write Data 
+
 Make this byte wide with a clock enable

@@ -10,7 +10,7 @@ Please follow the development at:
 The following projects currently exist for this board:
 - [DSP Mandelbrot](https://github.com/hoglet67/DSPFract)
 - [Music 5000/3000](https://github.com/hoglet67/Music5000)
-- [Atom Fpga](https://github.com/hoglet67/AtomFpga) ([instructions](Project:-Atom-Fpga))
+- [Atom Fpga](https://github.com/hoglet67/AtomFpga) (instructions: [[Project:-Atom-Fpga]])
 - [Frame Buffer](https://github.com/hoglet67/Beeb1MHzBusFpga/tree/master/frame_buffer) (in development)
 - [Full HD Life](https://github.com/hoglet67/Beeb1MHzBusFpga/tree/master/life) (in development)
 

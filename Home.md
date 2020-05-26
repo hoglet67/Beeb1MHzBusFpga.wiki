@@ -7,4 +7,12 @@ The Beeb1MHzBusFpga is an open FPGA add-on PCB that allows a Xilinx FPGA Spartan
 Please follow the development at:
 [Stardot Thread](https://stardot.org.uk/forums/viewtopic.php?f=3&t=16643)
 
+The following projects currently exist for this board:
+- [DSP Mandelbrot](https://github.com/hoglet67/DSPFract)
+- [Music 5000/3000](https://github.com/hoglet67/Music5000)
+- [Atom Fpga](https://github.com/hoglet67/AtomFpga) ([instructions](Project:-Atom-Fpga))
+- [Frame Buffer](https://github.com/hoglet67/Beeb1MHzBusFpga/tree/master/frame_buffer) (in development)
+- [Full HD Life](https://github.com/hoglet67/Beeb1MHzBusFpga/tree/master/life) (in development)
+
+
 We have a [List](https://github.com/hoglet67/Beeb1MHzBusFpga/wiki/Legacy-1Mhz-Devices) of Legacy devices that can be attached using the 1MHz bus.

@@ -29,11 +29,11 @@ This is working well, but there are a few topological issues:
 
 **Sequence of Rows:**
 ```
-(NR+2) rows active (the first and last row need to be read twice)
+(NR+S+1) rows active, where S is the number of cascaded pipeline stages
 
         Mem Read           Mem Write
         --------           ---------
-        Row NR-S-1
+        Row NR-(S+1)
         Row NR-S
         ...
         Row NR-1

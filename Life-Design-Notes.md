@@ -33,6 +33,9 @@ This is working well, but there are a few topological issues:
 
         Mem Read           Mem Write
         --------           ---------
+        Row NR-S-1
+        Row NR-S
+        ...
         Row NR-1
 Video   Row 0
 Video   Row 1           ==> Row 0 (*)

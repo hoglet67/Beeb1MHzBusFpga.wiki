@@ -23,6 +23,12 @@ Software features include:
 - RLE files are displayed in alphabetical order (using a 6502 implementation of [QuickSort](http://c64os.com/post/?p=58))
 - RLE metadata (such as name, author and pattern size) is displayed alongside filenames
 
+## Other bits
+
+You also need a Digilent PMOD VGA (Digilent Part No 410-345)
+* [RS 146-5603](https://uk.rs-online.com/web/p/processor-microcontroller-development-kits/1465603/)
+* [Farnell 2768189](https://uk.farnell.com/digilent/410-345/pmod-board-video-graphics-array/dp/2768189)
+
 ## Installation
 
 A development release of the HD Life FPGA project is available at:

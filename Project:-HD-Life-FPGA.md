@@ -28,7 +28,7 @@ Software features include:
 A development release of the HD Life FPGA project is available at:
 https://github.com/hoglet67/Beeb1MHzBusFpga/releases
 
-It's compiled to run at 1600x1200 resolution over VGA (connected using a Digilent PMOD-VGA plugging into PMOD 1 and 2).
+It's compiled to run at 1600x1200 resolution over VGA (using a Digilent PMOD-VGA plugged into PMOD1/2).
 
 Program the design into the EEPIZZA board in the usual way (see [[Assembly Notes]] for a walk though of this step)
 

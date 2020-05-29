@@ -60,10 +60,11 @@ The HD LIfe FPGA projects is compatible with the updated DataCentre and RAMFS 2.
 
 The software will not currently work over the Tube; any second processor must be disable
 
-## Future Work
+## Ideas for Future Work
 
 **Hardware:**
 * Support Panning at 1x Zoom
+* Support Zooming at any integer multiple (i.e. 2x 3x 4x 5x 6x 7x 8x)
 * Produce a multi-boot version that supports several resolutions (selected using jumpers on PMOD 3)
 
 **Software:**

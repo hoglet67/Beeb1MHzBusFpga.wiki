@@ -17,7 +17,7 @@ Hardware features include:
 Software features include:
 - user interface runs on the Beeb screen in Mode 0
 - written in 6502 assembler and is highly responsive
-- statistics such a generation and cell counts update in real time
+- statistics such as generation and cell counts update in real time
 - supports upto 4 disks of RLE pattern files (max 24 files per disk)
 - disks are indexed at run time, making it easy to add new files (e.g. by downloading from [LifeWiki](https://www.conwaylife.com/wiki/Main_Page)
 - RLE files are displayed in alphabetical order (using a 6502 implementation of [QuickSort](http://c64os.com/post/?p=58))
@@ -37,8 +37,6 @@ Add the beebfpga0.ssd disk image to you Beeb filesystem.
 Boot the disc using Shift-BREAK.
 
 Other resolutions are possible (including 800x600, 1024x768, 1280x1024 and 1920x1080), but these require changing a `define in the [life.v file](https://github.com/hoglet67/Beeb1MHzBusFpga/blob/master/life/life.v#L13) and rebuilding the FPGA.
-
-I hope to make a multi-boot version available soon that supports several resolutions.
 
 ## Compatibility
 
@@ -60,4 +58,24 @@ The HD LIfe FPGA projects is compatible with the updated DataCentre and RAMFS 2.
 
 **Compatibility with Second Processors**
 
-The software will not currently work over the Tube; any second processor must be disabled.
+The software will not currently work over the Tube; any second processor must be disable
+
+## Future Work
+
+**Hardware:**
+* Support Panning at 1x Zoom
+* Produce a multi-boot version that supports several resolutions (selected using jumpers on PMOD 3)
+
+**Software:**
+* Populate disks 1-3 with interesting RLE pattern files
+* Slow motion modes (i.e. update 1 frame in N) (might be easier to do this in hardware)
+* Save playfield back to disk as a compressed bitmap (plus utility to convert to .png)
+* Pattern editing mode
+
+## Known Issues
+
+* Some tearing may be visible at when panning at 2x Zoom (because there is insufficient block RAM to double buffer). At higher zoom the scaler buffer is double-buffered, so panning should be super smooth.
+* Masking of the boundary only works well at 1x speed
+* Panning not possible at 1x Zoom
+* Boundary not visble at 1x Zoom
+* Some VGA monitors have a panel with a fixed update rate, and slight frame rate difference result in judder. This is most noticable when using the velocity-based panning.

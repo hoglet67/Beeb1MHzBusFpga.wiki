@@ -1,6 +1,10 @@
 ## Introduction
 
+https://www.youtube.com/watch?v=o5yG-FKZMd4&t=182s
+
 *HD Life FPGA* is an FPGA implementation of Conway's Life for the Beeb 1MHz Bus FPGA board.
+
+[![IMAGE ALT TEXT](https://raw.githubusercontent.com/wiki/hoglet67/Beeb1MHzBusFpga/images/life_video.png)](http://www.youtube.com/watch?v=zaddbnoCRkE "Short BBC Micro HD Life FPGA Demo")
 
 It uses a Digilent PmodVGA (Part No 410-345) to connect to a VGA monitor (get this at [RS 146-5603](https://uk.rs-online.com/web/p/processor-microcontroller-development-kits/1465603/) or [Farnell 2768189](https://uk.farnell.com/digilent/410-345/pmod-board-video-graphics-array/dp/2768189))
 

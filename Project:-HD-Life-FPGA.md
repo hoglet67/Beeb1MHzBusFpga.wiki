@@ -2,6 +2,10 @@
 
 *HD Life FPGA* is an FPGA implementation of Conway's Life for the Beeb 1MHz Bus FPGA board.
 
+It uses a Digilent PMOD VGA (Digilent Part No 410-345) to connect to a VGA monitor (get this at [RS 146-5603](https://uk.rs-online.com/web/p/processor-microcontroller-development-kits/1465603/) or [Farnell 2768189](https://uk.farnell.com/digilent/410-345/pmod-board-video-graphics-array/dp/2768189))
+
+[[images/life_board.jpg]]
+
 Hardware features include:
 - supports resolutions up to full HD (1920x1080) over VGA at 60Hz
 - video is refreshed at 60fps regardless of the complexity of the scene
@@ -23,26 +27,22 @@ Software features include:
 - RLE files are displayed in alphabetical order (using a 6502 implementation of [QuickSort](http://c64os.com/post/?p=58))
 - RLE metadata (such as name, author and pattern size) is displayed alongside filenames
 
-## Other bits
-
-You also need a Digilent PMOD VGA (Digilent Part No 410-345)
-* [RS 146-5603](https://uk.rs-online.com/web/p/processor-microcontroller-development-kits/1465603/)
-* [Farnell 2768189](https://uk.farnell.com/digilent/410-345/pmod-board-video-graphics-array/dp/2768189)
+[[images/life_ui.png]]
 
 ## Installation
 
 A development release of the HD Life FPGA project is available at:
 https://github.com/hoglet67/Beeb1MHzBusFpga/releases
 
-It's compiled to run at 1600x1200 resolution over VGA (using a Digilent PMOD-VGA plugged into PMOD1/2).
+There are FPGA .bit and .mcs files for individual resolutions. These are programmed into the EEPIZZA board in the usual way using iMPACT (see [[Assembly Notes]] for a walk though of this step)
 
-Program the design into the EEPIZZA board in the usual way (see [[Assembly Notes]] for a walk though of this step)
+Alternatively, there is a multiboot version that picks the resolution on power up by looking at jumpers on connector PM2:
 
-Add the beebfpga0.ssd disk image to you Beeb filesystem.
+[[images/life_pm2_jumpers.png]]
 
-Boot the disc using Shift-BREAK.
-
-Other resolutions are possible (including 800x600, 1024x768, 1280x1024 and 1920x1080), but these require changing a `define in the [life.v file](https://github.com/hoglet67/Beeb1MHzBusFpga/blob/master/life/life.v#L13) and rebuilding the FPGA.
+One you have the board programmed, the User Interface software needs to be installed on the Beeb:
+* Add the beebfpga0.ssd disk image to you Beeb MMB filesystem (or write to a real floppy disk)
+* Boot the disc using Shift-BREAK.
 
 ## Compatibility
 
@@ -86,3 +86,11 @@ The software will not currently work over the Tube; any second processor must be
 * Panning not possible at 1x Zoom
 * Boundary not visble at 1x Zoom
 * Some VGA monitors have a panel with a fixed update rate, and slight frame rate difference result in judder. This is most noticable when using the velocity-based panning.
+
+## Some images
+
+[[images/life_6eng_1.jpg]]
+[[images/life_6eng_2.jpg]]
+[[images/life_6eng_4.jpg]]
+[[images/life_6eng_8.jpg]]
+[[images/life_6eng_16.jpg]]

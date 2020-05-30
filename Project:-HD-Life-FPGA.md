@@ -2,7 +2,7 @@
 
 *HD Life FPGA* is an FPGA implementation of Conway's Life for the Beeb 1MHz Bus FPGA board.
 
-It uses a Digilent PMOD VGA (Digilent Part No 410-345) to connect to a VGA monitor (get this at [RS 146-5603](https://uk.rs-online.com/web/p/processor-microcontroller-development-kits/1465603/) or [Farnell 2768189](https://uk.farnell.com/digilent/410-345/pmod-board-video-graphics-array/dp/2768189))
+It uses a Digilent PmodVGA (Part No 410-345) to connect to a VGA monitor (get this at [RS 146-5603](https://uk.rs-online.com/web/p/processor-microcontroller-development-kits/1465603/) or [Farnell 2768189](https://uk.farnell.com/digilent/410-345/pmod-board-video-graphics-array/dp/2768189))
 
 [[images/life_board.jpg]]
 

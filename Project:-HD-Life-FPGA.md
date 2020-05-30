@@ -1,7 +1,5 @@
 ## Introduction
 
-https://www.youtube.com/watch?v=o5yG-FKZMd4&t=182s
-
 *HD Life FPGA* is an FPGA implementation of Conway's Life for the Beeb 1MHz Bus FPGA board.
 
 [![IMAGE ALT TEXT](https://raw.githubusercontent.com/wiki/hoglet67/Beeb1MHzBusFpga/images/life_video.png)](http://www.youtube.com/watch?v=zaddbnoCRkE "Short BBC Micro HD Life FPGA Demo")

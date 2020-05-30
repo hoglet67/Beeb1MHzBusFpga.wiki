@@ -34,15 +34,46 @@ Software features include:
 A development release of the HD Life FPGA project is available at:
 https://github.com/hoglet67/Beeb1MHzBusFpga/releases
 
+This includes Beeb disc images and FPGA programming files:
+```
+beeb_fpga_life_20200530_1436/fpgalife0.ssd
+beeb_fpga_life_20200530_1436/fpgalife1.ssd
+beeb_fpga_life_20200530_1436/fpgalife2.ssd
+beeb_fpga_life_20200530_1436/fpgalife3.ssd
+beeb_fpga_life_20200530_1436/loader.log
+beeb_fpga_life_20200530_1436/life_1024_768.bin
+beeb_fpga_life_20200530_1436/life_1024_768.bit
+beeb_fpga_life_20200530_1436/life_1024_768.mcs
+beeb_fpga_life_20200530_1436/life_1280_1024.bin
+beeb_fpga_life_20200530_1436/life_1280_1024.bit
+beeb_fpga_life_20200530_1436/life_1280_1024.mcs
+beeb_fpga_life_20200530_1436/life_1280_720.bin
+beeb_fpga_life_20200530_1436/life_1280_720.bit
+beeb_fpga_life_20200530_1436/life_1280_720.mcs
+beeb_fpga_life_20200530_1436/life_1280_768.bin
+beeb_fpga_life_20200530_1436/life_1280_768.bit
+beeb_fpga_life_20200530_1436/life_1280_768.mcs
+beeb_fpga_life_20200530_1436/life_1600_1200.bin
+beeb_fpga_life_20200530_1436/life_1600_1200.bit
+beeb_fpga_life_20200530_1436/life_1600_1200.mcs
+beeb_fpga_life_20200530_1436/life_1920_1080.bin
+beeb_fpga_life_20200530_1436/life_1920_1080.bit
+beeb_fpga_life_20200530_1436/life_1920_1080.mcs
+beeb_fpga_life_20200530_1436/life_800_600.bin
+beeb_fpga_life_20200530_1436/life_800_600.bit
+beeb_fpga_life_20200530_1436/life_800_600.mcs
+beeb_fpga_life_20200530_1436/multiboot.mcs
+```
+
 There are FPGA .bit and .mcs files for individual resolutions. These are programmed into the EEPIZZA board in the usual way using iMPACT (see [[Assembly Notes]] for a walk though of this step)
 
-Alternatively, there is a multiboot version that picks the resolution on power up by looking at jumpers on connector PM2:
-
-[[images/life_pm2_jumpers.png]]
+Alternatively, there is a single multiboot image that picks the resolution on power up by looking at jumpers on connector PM2, as shown in the diagram below.
 
 One you have the board programmed, the User Interface software needs to be installed on the Beeb:
 * Add the beebfpga0.ssd disk image to you Beeb MMB filesystem (or write to a real floppy disk)
 * Boot the disc using Shift-BREAK.
+
+[[images/life_pm2_jumpers.png]]
 
 ## Compatibility
 

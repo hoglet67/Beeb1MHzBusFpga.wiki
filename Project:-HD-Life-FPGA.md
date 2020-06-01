@@ -121,6 +121,7 @@ The software will not currently work over the Tube; any second processor must be
 * Panning not possible at 1x Zoom
 * Boundary not visble at 1x Zoom
 * Some VGA monitors have a panel with a fixed update rate, and slight frame rate difference result in judder. This is most noticable when using the velocity-based panning.
+* At 1920x1200, the 2x Zoom is slightly truncated vertically (due to lack of block RAM)
 
 ## Some images
 

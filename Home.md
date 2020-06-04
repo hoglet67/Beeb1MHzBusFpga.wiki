@@ -13,6 +13,6 @@ The following projects currently exist for this board:
 - [Atom Fpga](https://github.com/hoglet67/AtomFpga) (instructions: [[Project: Atom FPGA]])
 - [Full HD Life](https://github.com/hoglet67/Beeb1MHzBusFpga/tree/master/life) (instructions: [[Project: HD Life FPGA]])
 - [Frame Buffer](https://github.com/hoglet67/Beeb1MHzBusFpga/tree/master/frame_buffer) (in development)
-
+- [Paula (Amiga) Sound Card](https://github.com/dominicbeesley/1MPaula) (Dominic Beesley)
 
 We have a [List](https://github.com/hoglet67/Beeb1MHzBusFpga/wiki/Legacy-1Mhz-Devices) of Legacy devices that can be attached using the 1MHz bus.

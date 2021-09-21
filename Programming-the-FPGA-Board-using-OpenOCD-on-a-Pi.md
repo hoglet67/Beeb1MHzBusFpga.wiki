@@ -156,16 +156,18 @@ bcm2835gpio_speed_coeffs 236181 60
 The above instructions were written for Open OCD 0.10.0-5.
 
 For later versions of Open OCD a couple of things are different:
-- the local.cfg file contents are different
 - a different bscan file is needed
+- the local.cfg file contents are different
+
+The bscan file version from the master branch (not the single-tap branch) should be used:
+```
+wget https://github.com/quartiq/bscan_spi_bitstreams/raw/master/bscan_spi_xc6slx9.bit
+```
 
 The local.cfg file needs to contain just a single line:
 ```
 adapter speed 200
 ```
 
-The bscan file version from the master branch (not the single-tap branch) should be used:
-```
-wget https://github.com/quartiq/bscan_spi_bitstreams/raw/master/bscan_spi_xc6slx9.bit
-```
+Note, I experienced FLASH Write Errors and readback errors when the speed was 250 KHz, hence I've reduced it to 200 KHz. That seemed to resolve the issue. I didn't observe these issues with the old version. It's also possible it's my cable connections being slightly dodgy.
 

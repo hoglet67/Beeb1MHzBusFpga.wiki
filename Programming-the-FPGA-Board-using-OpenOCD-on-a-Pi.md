@@ -155,14 +155,15 @@ bcm2835gpio_speed_coeffs 236181 60
 
 These instructions were written for Open OCD 0.10.0-5
 
-For later versions of Open OCD you need to make a couple of changes:
+For later versions of Open OCD a couple of things are different:
 
-1. Change local.cfg to:
+Create a file in the current directory called local.cfg with the following contents:
 ```
 adapter speed 250
 ```
+(i.e. just this one line)
 
-2. A different bscan file is needed (from the master branch):
+Download the version of the bscan file from the master branch (not the single-tap branch)
 ```
 wget https://github.com/quartiq/bscan_spi_bitstreams/raw/master/bscan_spi_xc6slx9.bit
 ```

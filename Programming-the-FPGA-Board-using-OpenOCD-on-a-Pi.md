@@ -161,7 +161,7 @@ For later versions of Open OCD a couple of things are different:
 
 The local.cfg file needs to contain just a single line:
 ```
-adapter speed 250
+adapter speed 200
 ```
 
 The bscan file version from the master branch (not the single-tap branch) should be used:

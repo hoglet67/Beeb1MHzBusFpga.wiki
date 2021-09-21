@@ -10,12 +10,11 @@ Start with a recent release of Raspbian, logged in as the pi user.
 
 ## Install openocd
 
-Install openocd:
+Install openocd version 0.10.0-5:
 ```
 sudo apt-get update
-sudo apt-get install openocd
+sudo apt-get install openocd=0.10.0-5
 ```
-
 ## Create a local configuration file
 
 Create a file in the current directory called local.cfg with the following contents:
@@ -151,4 +150,19 @@ bcm2835gpio_peripheral_base 0xFE000000
 bcm2835gpio_speed_coeffs 236181 60
 ```
 (I've only tested an Pi 1B myself)
+
+# Later versions of OpenOCD
+
+These instructions were written for Open OCD 0.10.0-5
+
+For later versions of Open OCD you need to make a couple of changes:
+
+1. Change local.cfg to:
+```
+adapter speed 250
+```
+
+2. A different bscan file is needed (from the master branch):
+https://github.com/quartiq/bscan_spi_bitstreams/raw/master/bscan_spi_xc6slx9.bit
+
 

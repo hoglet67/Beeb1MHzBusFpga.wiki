@@ -163,6 +163,7 @@ adapter speed 250
 ```
 
 2. A different bscan file is needed (from the master branch):
-https://github.com/quartiq/bscan_spi_bitstreams/raw/master/bscan_spi_xc6slx9.bit
-
+```
+wget https://github.com/quartiq/bscan_spi_bitstreams/raw/master/bscan_spi_xc6slx9.bit
+```
 

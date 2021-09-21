@@ -151,7 +151,7 @@ bcm2835gpio_speed_coeffs 236181 60
 ```
 (I've only tested an Pi 1B myself)
 
-# Later versions of OpenOCD
+## Later versions of OpenOCD
 
 The above instructions were written for Open OCD 0.10.0-5.
 

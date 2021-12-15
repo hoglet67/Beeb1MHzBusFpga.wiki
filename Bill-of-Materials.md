@@ -76,7 +76,7 @@ This supports designs that provide VGA Output (e.g. the [DSP Fractal Renderer](h
 
 ## FPGA Module
 
-[Xilinx FPGA SPartan 6 XS6SLX9 Core Board](https://www.ebay.com/itm/Xilinx-XC6SLX9-Spartan-6-FPGA-Core-Board-Nano-Size-/111640406811) (eBay seller eepizza, price ~£25)
+[Xilinx FPGA SPartan 6 XS6SLX9 Core Board](https://www.ebay.com/itm/114663155388?hash=item1ab274e6bc:g:zSoAAOSwebJhNzyt) (eBay seller eepizza, price ~£25)
 
 The 6-pin programming header needs some modification to be accessible when the module is fitted. Options include:
 - desolder the header and fit on the reverse side

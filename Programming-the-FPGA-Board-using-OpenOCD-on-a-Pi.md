@@ -151,8 +151,7 @@ bcm2835gpio_speed_coeffs 236181 60
 ```
 (I've only tested an Pi 1B myself)
 
-A more comprehensive guide to using the Pi 4 as a programmer has been written by cyberbarter:
-https://stardot.org.uk/forums/viewtopic.php?p=347941#p347941
+A more comprehensive guide to using the Pi 4 as a programmer has been written by cyberbarter. It was originally posted to a [thread on stardot](https://stardot.org.uk/forums/viewtopic.php?p=347941#p347941). There is a local copy in PDF format [here](/hoglet67/Beeb1MHzBusFpga/wiki/files/Programming_on_a_Pi4.pdf).
 
 ## Later versions of OpenOCD
 

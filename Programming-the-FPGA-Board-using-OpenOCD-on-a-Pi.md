@@ -151,6 +151,9 @@ bcm2835gpio_speed_coeffs 236181 60
 ```
 (I've only tested an Pi 1B myself)
 
+A more comprehensive guide to using the Pi 4 as a programmer has been written by cyberbarter:
+https://stardot.org.uk/forums/viewtopic.php?p=347941#p347941
+
 ## Later versions of OpenOCD
 
 The above instructions were written for Open OCD 0.10.0-5.
